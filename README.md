@@ -1,12 +1,12 @@
 <h1 align="center">
   <div align="center">
-  <p class="color:#8B5CF6;">===============</p>
+  <p style="color:#8B5CF6;">===============</p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+BibingUhuy" alt="Typing SVG" />
-  <p class="color:#8B5CF6;">===============</p>
+  <p style="color:#8B5CF6;">===============</p>
   </div>
 </h1>
 <p align="center">
-  <img src="profile.png" width="150" height="auto" style="border-radius: 50%; border: 3px solid #8B5CF6; object-fit: cover;" alt="BibingUhuy Profile Picture"/>
+  <img src="profile.png" width="150" height="auto" style="border-radius:50%; border:3px solid #8B5CF6; object-fit:cover;" alt="BibingUhuy Profile Picture"/>
 </p><p align="center">
   <b>Independent Developer · Digital Creator · Founder</b>
 </p><p align="center">
