@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <img src="./profile.png" width="150" alt="BibingUhuy Profile Picture">
+  <img src="./profil.png" width="150" alt="BibingUhuy Profile Picture">
 </p>
 
 <p align="center">
