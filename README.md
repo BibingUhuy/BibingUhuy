@@ -29,11 +29,11 @@
     <td><b>Deskripsi</b></td>
   </tr>
   <tr>
-    <td><a href="https://bhycero.org"><b>Bhycero Group</b></a></td>
+    <td><a href="https://www.bhycero.org"><b>Bhycero Group</b></a></td>
     <td>Organisasi independen di bidang gaming dan teknologi.</td>
   </tr>
   <tr>
-    <td><a href="https://bhycero.my.id"><b>Bhycero Community</b></a></td>
+    <td><a href="https://www.bhycero.my.id"><b>Bhycero Community</b></a></td>
     <td>Komunitas digital yang berfokus pada Minecraft.</td>
   </tr>
   <tr>
@@ -64,11 +64,11 @@
     <td><b>Description</b></td>
   </tr>
   <tr>
-    <td><a href="https://bhycero.org"><b>Bhycero Group</b></a></td>
+    <td><a href="https://www.bhycero.org"><b>Bhycero Group</b></a></td>
     <td>An independent organization focused on gaming and technology.</td>
   </tr>
   <tr>
-    <td><a href="https://bhycero.my.id"><b>Bhycero Community</b></a></td>
+    <td><a href="https://www.bhycero.my.id"><b>Bhycero Community</b></a></td>
     <td>A digital community focused on Minecraft.</td>
   </tr>
   <tr>
