@@ -1,7 +1,9 @@
-<h1 align="center">Hi! 👋 I'm BibingUhuy</h1><p align="center">
+<h1 align="center">
   <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Halo%2C+Saya+BibingUhuy" alt="Typing SVG" />
-</div>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi%2C+👋+I'm+BibingUhuy" alt="Typing SVG" />
+  </div>
+</h1>
+<p align="center">
   <img src="https://github.com/BibingUhuy.png" width="150" height="auto" style="border-radius: 50%; object-fit: cover;" alt="BibingUhuy Profile Picture"/>
 </p><p align="center">
   <b>Independent Developer · Digital Creator · Founder</b>
