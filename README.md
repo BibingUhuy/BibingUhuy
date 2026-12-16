@@ -1,8 +1,8 @@
 <h1 align="center">
   <div align="center">
-  <p class="color=8B5CF6">"</p>
+  <p class="color=#8B5CF6">===============</p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+BibingUhuy" alt="Typing SVG" />
-  <p class="color=8B5CF6">"</p>
+  <p class="color=#8B5CF6">===============</p>
   </div>
 </h1>
 <p align="center">
