@@ -1,5 +1,5 @@
 <h1 align="center">Hi! 👋 I'm BibingUhuy</h1><p align="center">
-  <img src="https://github.com/BibingUhuy.png" width="150" height="150" style="border-radius:50%;" alt="BibingUhuy Profile Picture"/>
+  <img src="https://github.com/BibingUhuy.png" width="150" height="150" style="border-radius:50%; radius:50%" alt="BibingUhuy Profile Picture"/>
 </p><p align="center">
   <b>Independent Developer · Digital Creator · Founder</b>
 </p><p align="center">
