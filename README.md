@@ -1,4 +1,4 @@
-<!-- ================= HEADER ================= --><h1 align="center">Hi! 👋 I'm BibingUhuy</h1><p align="center">
+<h1 align="center">Hi! 👋 I'm BibingUhuy</h1><p align="center">
   <img src="https://github.com/BibingUhuy.png" width="150" height="150" style="border-radius:50%;" alt="BibingUhuy Profile Picture"/>
 </p><p align="center">
   <b>Independent Developer · Digital Creator · Founder</b>
@@ -9,9 +9,10 @@
   <img src="https://img.shields.io/badge/Status-Building%20Projects-8B5CF6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Location-Indonesia-8B5CF6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Open%20to-Collaboration-8B5CF6?style=flat-square"/>
-</p>---
+</p>
+<hr>
 
-<!-- ================= INDONESIA ================= --><h2 id="indonesia">🇮🇩 Tentang Saya</h2><p>
+<h2 id="indonesia">🇮🇩 Tentang Saya</h2><p>
   Halo! Saya <b>BibingUhuy</b>, seorang pengembang independen dan kreator digital dari Indonesia.
 </p><p>
   Saya senang membangun pengalaman digital, mengembangkan aplikasi web, serta mengubah ide kreatif menjadi proyek yang nyata dan bermanfaat.
@@ -28,24 +29,25 @@
     <td><b>Deskripsi</b></td>
   </tr>
   <tr>
-    <td><b>Bhycero Group</b></td>
+    <td><a href="https://bhycero.org"><b>Bhycero Group</b></a></td>
     <td>Organisasi independen di bidang gaming dan teknologi.</td>
   </tr>
   <tr>
-    <td><b>Bhycero Community</b></td>
+    <td><a href="https://bhycero.my.id"><b>Bhycero Community</b></a></td>
     <td>Komunitas digital yang berfokus pada Minecraft.</td>
   </tr>
   <tr>
-    <td><b>ROVIA</b></td>
-    <td>Platform komunikasi dan komunitas independen.</td>
+    <td><a href="https://cssm.bhycero.my.id"><b>CSSM</b></a></td>
+    <td>Platform cek status server Minecraft.</td>
   </tr>
   <tr>
-    <td><b>BLOCKGEN</b></td>
+    <td><a href="https://blockgen.bhycero.my.id"><b>BLOCKGEN</b></a></td>
     <td>Perangkat utilitas Minecraft dan skin preview.</td>
   </tr>
-</table>---
+</table>
+<hr>
 
-<!-- ================= ENGLISH ================= --><h2 id="english">🇬🇧 About Me</h2><p>
+<h2 id="english">🇬🇧 About Me</h2><p>
   Hello! I'm <b>BibingUhuy</b>, an independent developer and digital creator from Indonesia.
 </p><p>
   I enjoy building digital experiences, developing web applications, and transforming creative ideas into meaningful and functional projects.
@@ -62,24 +64,25 @@
     <td><b>Description</b></td>
   </tr>
   <tr>
-    <td><b>Bhycero Group</b></td>
+    <td><a href="https://bhycero.org"><b>Bhycero Group</b></a></td>
     <td>An independent organization focused on gaming and technology.</td>
   </tr>
   <tr>
-    <td><b>Bhycero Community</b></td>
+    <td><a href="https://bhycero.my.id"><b>Bhycero Community</b></a></td>
     <td>A digital community focused on Minecraft.</td>
   </tr>
   <tr>
-    <td><b>ROVIA</b></td>
-    <td>An independent communication and community platform.</td>
+    <td><a href="https://cssm.bhycero.my.id"><b>CSSM</b></a></td>
+    <td>Minecraft server status check platform.</td>
   </tr>
   <tr>
-    <td><b>BLOCKGEN</b></td>
+    <td><a href="https://blockgen.bhycero.my.id"><b>BLOCKGEN</b></a></td>
     <td>Minecraft utilities and skin preview tools.</td>
   </tr>
-</table>---
+</table>
+<hr>
 
-<!-- ================= TECH STACK ================= --><h2 align="center">🛠️ Skills & Technologies</h2><p align="center">
+<h2 align="center">🛠️ Skills & Technologies</h2><p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -92,9 +95,10 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</p>---
+</p>
+<hr>
 
-<!-- ================= GITHUB STATS ================= --><h2 align="center">📊 GitHub Statistics</h2><div align="center">
+<h2 align="center">📊 GitHub Statistics</h2><div align="center">
   <a href="https://github.com/BibingUhuy">
     <img height="170" src="https://github-readme-stats.vercel.app/api?username=BibingUhuy&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
   </a>
@@ -103,18 +107,20 @@
   </a>
 </div><br/><div align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=BibingUhuy&theme=midnight-purple&hide_border=true" alt="GitHub Streak"/>
-</div>---
+</div>
+<hr>
 
-<!-- ================= CONTACT ================= --><h2 align="center">📬 Contact & Social</h2><p align="center">
+<h2 align="center">📬 Contact & Social</h2><p align="center">
   <a href="https://github.com/BibingUhuy">
     <img src="https://img.shields.io/badge/GitHub-BibingUhuy-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://bhycero.web.id">
     <img src="https://img.shields.io/badge/Website-Bhycero-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
-</p>---
+</p>
+<hr>
 
-<!-- ================= FOOTER ================= --><h3 align="center">Create • Innovate • Inspire</h3><p align="center">
+<h3 align="center">Create • Innovate • Inspire</h3><p align="center">
   <i>Building ideas into reality, one project at a time.</i>
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=120&section=footer" width="100%" alt="Footer"/>
